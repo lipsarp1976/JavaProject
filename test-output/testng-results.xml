@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="1" total="8" passed="6" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-07T22:51:13 IST" name="Parallel Suite" finished-at="2025-09-07T22:51:13 IST" duration-ms="98">
+    <groups>
+      <group name="Sanity">
+        <method signature="ArrayTests.arrayListAddFunction()[pri:0, instance:arraytest.ArrayTests@a1153bc]" name="arrayListAddFunction" class="arraytest.ArrayTests"/>
+        <method signature="ArrayTests.arrayListRemoveSpecificElementByValue()[pri:0, instance:arraytest.ArrayTests@a1153bc]" name="arrayListRemoveSpecificElementByValue" class="arraytest.ArrayTests"/>
+      </group> <!-- Sanity -->
+      <group name="smoke">
+        <method signature="ArrayTests.test1()[pri:1, instance:arraytest.ArrayTests@a1153bc]" name="test1" class="arraytest.ArrayTests"/>
+      </group> <!-- smoke -->
+    </groups>
+    <test started-at="2025-09-07T22:51:13 IST" name="Parallel Tests" finished-at="2025-09-07T22:51:13 IST" duration-ms="98">
+      <class name="arraytest.ArrayTests">
+        <test-method is-config="true" signature="beforeSuite()[pri:0, instance:arraytest.ArrayTests@a1153bc]" started-at="2025-09-07T22:51:13 IST" name="beforeSuite" finished-at="2025-09-07T22:51:13 IST" duration-ms="13" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeSuite -->
+        <test-method is-config="true" signature="beforeTest()[pri:0, instance:arraytest.ArrayTests@a1153bc]" started-at="2025-09-07T22:51:13 IST" name="beforeTest" finished-at="2025-09-07T22:51:13 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeTest -->
+        <test-method is-config="true" signature="beforeClass()[pri:0, instance:arraytest.ArrayTests@a1153bc]" started-at="2025-09-07T22:51:13 IST" name="beforeClass" finished-at="2025-09-07T22:51:13 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeClass -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:arraytest.ArrayTests@a1153bc]" started-at="2025-09-07T22:51:13 IST" name="beforeMethod" finished-at="2025-09-07T22:51:13 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="arrayListAddFunction()[pri:0, instance:arraytest.ArrayTests@a1153bc]" started-at="2025-09-07T22:51:13 IST" name="arrayListAddFunction" finished-at="2025-09-07T22:51:13 IST" duration-ms="6" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- arrayListAddFunction -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:arraytest.ArrayTests@a1153bc]" started-at="2025-09-07T22:51:13 IST" name="afterMethod" finished-at="2025-09-07T22:51:13 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method signature="arrayListRemoveSpecificElementByValue()[pri:0, instance:arraytest.ArrayTests@a1153bc]" started-at="2025-09-07T22:51:13 IST" name="arrayListRemoveSpecificElementByValue" finished-at="2025-09-07T22:51:13 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- arrayListRemoveSpecificElementByValue -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:arraytest.ArrayTests@a1153bc]" started-at="2025-09-07T22:51:13 IST" name="beforeMethod" finished-at="2025-09-07T22:51:13 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:arraytest.ArrayTests@a1153bc]" started-at="2025-09-07T22:51:13 IST" name="afterMethod" finished-at="2025-09-07T22:51:13 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method signature="arrayListRemoveSpecificElementByValue()[pri:0, instance:arraytest.ArrayTests@a1153bc]" started-at="2025-09-07T22:51:13 IST" name="arrayListRemoveSpecificElementByValue" finished-at="2025-09-07T22:51:13 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- arrayListRemoveSpecificElementByValue -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:arraytest.ArrayTests@a1153bc]" started-at="2025-09-07T22:51:13 IST" name="beforeMethod" finished-at="2025-09-07T22:51:13 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:arraytest.ArrayTests@a1153bc]" started-at="2025-09-07T22:51:13 IST" name="afterMethod" finished-at="2025-09-07T22:51:13 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:arraytest.ArrayTests@a1153bc]" started-at="2025-09-07T22:51:13 IST" name="beforeMethod" finished-at="2025-09-07T22:51:13 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="arrayListRemoveSpecificElementByValue()[pri:0, instance:arraytest.ArrayTests@a1153bc]" started-at="2025-09-07T22:51:13 IST" name="arrayListRemoveSpecificElementByValue" finished-at="2025-09-07T22:51:13 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- arrayListRemoveSpecificElementByValue -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:arraytest.ArrayTests@a1153bc]" started-at="2025-09-07T22:51:13 IST" name="afterMethod" finished-at="2025-09-07T22:51:13 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method signature="arrayListRemoveSpecificElement()[pri:0, instance:arraytest.ArrayTests@a1153bc]" started-at="2025-09-07T22:51:13 IST" name="arrayListRemoveSpecificElement" depends-on-groups="Sanity" finished-at="2025-09-07T22:51:13 IST" depends-on-methods="arraytest.ArrayTests.arrayListAddFunction" duration-ms="2" status="FAIL">
+          <exception class="java.lang.AssertionError">
+            <full-stacktrace>
+              <![CDATA[java.lang.AssertionError
+at arraytest.ArrayTests.arrayListRemoveSpecificElement(ArrayTests.java:40)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.AssertionError -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- arrayListRemoveSpecificElement -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:arraytest.ArrayTests@a1153bc]" started-at="2025-09-07T22:51:13 IST" name="beforeMethod" finished-at="2025-09-07T22:51:13 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:arraytest.ArrayTests@a1153bc]" started-at="2025-09-07T22:51:13 IST" name="afterMethod" finished-at="2025-09-07T22:51:13 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:arraytest.ArrayTests@a1153bc]" started-at="2025-09-07T22:51:13 IST" name="beforeMethod" finished-at="2025-09-07T22:51:13 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method signature="test1()[pri:1, instance:arraytest.ArrayTests@a1153bc]" started-at="2025-09-07T22:51:13 IST" name="test1" finished-at="2025-09-07T22:51:13 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test1 -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:arraytest.ArrayTests@a1153bc]" started-at="2025-09-07T22:51:13 IST" name="afterMethod" finished-at="2025-09-07T22:51:13 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method signature="test2()[pri:2, instance:arraytest.ArrayTests@a1153bc]" started-at="2025-09-07T22:51:13 IST" name="test2" finished-at="2025-09-07T22:51:13 IST" depends-on-methods="arraytest.ArrayTests.test1" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test2 -->
+        <test-method is-config="true" signature="beforeMethod()[pri:0, instance:arraytest.ArrayTests@a1153bc]" started-at="2025-09-07T22:51:13 IST" name="beforeMethod" finished-at="2025-09-07T22:51:13 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- beforeMethod -->
+        <test-method is-config="true" signature="afterMethod()[pri:0, instance:arraytest.ArrayTests@a1153bc]" started-at="2025-09-07T22:51:13 IST" name="afterMethod" finished-at="2025-09-07T22:51:13 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterMethod -->
+        <test-method is-config="true" signature="afterClass()[pri:0, instance:arraytest.ArrayTests@a1153bc]" started-at="2025-09-07T22:51:13 IST" name="afterClass" finished-at="2025-09-07T22:51:13 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterClass -->
+        <test-method is-config="true" signature="afterTest()[pri:0, instance:arraytest.ArrayTests@a1153bc]" started-at="2025-09-07T22:51:13 IST" name="afterTest" finished-at="2025-09-07T22:51:13 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterTest -->
+        <test-method is-config="true" signature="afterSuite()[pri:0, instance:arraytest.ArrayTests@a1153bc]" started-at="2025-09-07T22:51:13 IST" name="afterSuite" finished-at="2025-09-07T22:51:13 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- afterSuite -->
+      </class> <!-- arraytest.ArrayTests -->
+    </test> <!-- Parallel Tests -->
+  </suite> <!-- Parallel Suite -->
+</testng-results>

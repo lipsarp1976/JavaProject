@@ -1,0 +1,7 @@
+<suite name="Parallel Suite" parallel="tests" thread-count="1">
+  <test name="Parallel Tests">
+    <classes>
+      <class name="arraytest.ArrayTests"/>
+    </classes>
+  </test>
+</suite>
